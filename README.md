@@ -12,7 +12,7 @@ One Google Sheets formula that lists who hasn't checked in yet — in a single c
 python3 -P -s main.py
 ```
 
-It writes the entry text to `/output/entry.txt` (942 characters, inside the 1–1000 gate).
+It writes the entry text to `/output/entry.txt` (943 characters, inside the 1–1000 gate).
 
 ---
 
